@@ -1,0 +1,190 @@
+[
+  {
+    "ecu": "VCU",
+    "dtcCode": "V00111",
+    "formattedCode": "U2001-11",
+    "description": "VCU communication timeout with BMS",
+    "severity": 3
+  },
+  {
+    "ecu": "VCU",
+    "dtcCode": "V00211",
+    "formattedCode": "U2002-11",
+    "description": "VCU sensor voltage too low",
+    "severity": 2
+  },
+  {
+    "ecu": "VCU",
+    "dtcCode": "V00364",
+    "formattedCode": "P2003-64",
+    "description": "Vehicle speed sensor signal invalid",
+    "severity": 4
+  },
+  {
+    "ecu": "VCU",
+    "dtcCode": "V00498",
+    "formattedCode": "U2004-98",
+    "description": "VCU Overtemperature warning",
+    "severity": 5
+  },
+  {
+    "ecu": "VCU",
+    "dtcCode": "V00504",
+    "formattedCode": "P2005-04",
+    "description": "Torque request mismatch",
+    "severity": 3
+  },
+
+  {
+    "ecu": "BCM",
+    "dtcCode": "B00111",
+    "formattedCode": "B1001-11",
+    "description": "BCM lighting control circuit short to ground",
+    "severity": 2
+  },
+  {
+    "ecu": "BCM",
+    "dtcCode": "B00211",
+    "formattedCode": "B1002-11",
+    "description": "BCM CAN bus off detected",
+    "severity": 4
+  },
+  {
+    "ecu": "BCM",
+    "dtcCode": "B00319",
+    "formattedCode": "P1003-19",
+    "description": "Door open sensor circuit high",
+    "severity": 1
+  },
+  {
+    "ecu": "BCM",
+    "dtcCode": "B00464",
+    "formattedCode": "B1004-64",
+    "description": "BCM signal plausibility failure",
+    "severity": 3
+  },
+  {
+    "ecu": "BCM",
+    "dtcCode": "B00598",
+    "formattedCode": "U1005-98",
+    "description": "BCM internal temperature too high",
+    "severity": 4
+  },
+
+  {
+    "ecu": "EPS",
+    "dtcCode": "E00111",
+    "formattedCode": "U3001-11",
+    "description": "EPS motor circuit short to ground",
+    "severity": 3
+  },
+  {
+    "ecu": "EPS",
+    "dtcCode": "E00264",
+    "formattedCode": "P3002-64",
+    "description": "Steering torque sensor signal implausible",
+    "severity": 4
+  },
+  {
+    "ecu": "EPS",
+    "dtcCode": "E00304",
+    "formattedCode": "U3003-04",
+    "description": "Power supply undervoltage detected",
+    "severity": 2
+  },
+  {
+    "ecu": "EPS",
+    "dtcCode": "E00498",
+    "formattedCode": "U3004-98",
+    "description": "EPS overheating",
+    "severity": 5
+  },
+
+  {
+    "ecu": "EDS",
+    "dtcCode": "D00164",
+    "formattedCode": "P4001-64",
+    "description": "Drive motor phase U-V mismatch",
+    "severity": 3
+  },
+  {
+    "ecu": "EDS",
+    "dtcCode": "D00211",
+    "formattedCode": "U4002-11",
+    "description": "Resolver signal short to ground",
+    "severity": 4
+  },
+  {
+    "ecu": "EDS",
+    "dtcCode": "D00319",
+    "formattedCode": "P4003-19",
+    "description": "EDS current sensor overcurrent detected",
+    "severity": 4
+  },
+  {
+    "ecu": "EDS",
+    "dtcCode": "D00404",
+    "formattedCode": "U4004-04",
+    "description": "EDS internal watchdog reset occurred",
+    "severity": 5
+  },
+
+  {
+    "ecu": "ACM",
+    "dtcCode": "A00111",
+    "formattedCode": "U5001-11",
+    "description": "ACM CAN communication failure",
+    "severity": 2
+  },
+  {
+    "ecu": "ACM",
+    "dtcCode": "A00264",
+    "formattedCode": "P5002-64",
+    "description": "Airbag deployment loop resistance too high",
+    "severity": 5
+  },
+  {
+    "ecu": "ACM",
+    "dtcCode": "A00311",
+    "formattedCode": "B5003-11",
+    "description": "Crash sensor short to battery",
+    "severity": 4
+  },
+  {
+    "ecu": "ACM",
+    "dtcCode": "A00498",
+    "formattedCode": "U5004-98",
+    "description": "ACM internal error, reset required",
+    "severity": 5
+  },
+  
+  {
+    "ecu": "BMS",
+    "dtcCode": "D00904",
+    "formattedCode": "U1009-04",
+    "description": "BMS internal watchdog reset",
+    "severity": 4
+  },
+  {
+    "ecu": "BMS",
+    "dtcCode": "D01011",
+    "formattedCode": "U1010-11",
+    "description": "Battery cell voltage imbalance",
+    "severity": 3
+  },
+  {
+    "ecu": "BMS",
+    "dtcCode": "D01164",
+    "formattedCode": "P1011-64",
+    "description": "Temperature sensor mismatch",
+    "severity": 2
+  },
+  {
+    "ecu": "BMS",
+    "dtcCode": "D01298",
+    "formattedCode": "U1012-98",
+    "description": "Overtemperature fault in HV battery",
+    "severity": 5
+  }
+]
+

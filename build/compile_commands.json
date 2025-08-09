@@ -1,0 +1,44 @@
+[
+{
+  "directory": "D:/QTapplication/DiagTool/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DUSE_VECTOR_API=1 -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/QTapplication/DiagTool/build/DiagTool_autogen/include -ID:/QTapplication/DiagTool/src -ID:/QTapplication/DiagTool/libs -isystem C:/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Qt/6.9.1/mingw_64/include -isystem C:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Qt/6.9.1/mingw_64/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\DiagTool.dir\\DiagTool_autogen\\mocs_compilation.cpp.obj -c D:\\QTapplication\\DiagTool\\build\\DiagTool_autogen\\mocs_compilation.cpp",
+  "file": "D:/QTapplication/DiagTool/build/DiagTool_autogen/mocs_compilation.cpp",
+  "output": "D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool.dir/DiagTool_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/QTapplication/DiagTool/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DUSE_VECTOR_API=1 -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/QTapplication/DiagTool/build/DiagTool_autogen/include -ID:/QTapplication/DiagTool/src -ID:/QTapplication/DiagTool/libs -isystem C:/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Qt/6.9.1/mingw_64/include -isystem C:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Qt/6.9.1/mingw_64/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\DiagTool.dir\\main.cpp.obj -c D:\\QTapplication\\DiagTool\\main.cpp",
+  "file": "D:/QTapplication/DiagTool/main.cpp",
+  "output": "D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/QTapplication/DiagTool/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DUSE_VECTOR_API=1 -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/QTapplication/DiagTool/build/DiagTool_autogen/include -ID:/QTapplication/DiagTool/src -ID:/QTapplication/DiagTool/libs -isystem C:/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Qt/6.9.1/mingw_64/include -isystem C:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Qt/6.9.1/mingw_64/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\DiagTool.dir\\src\\view\\MainWindow.cpp.obj -c D:\\QTapplication\\DiagTool\\src\\view\\MainWindow.cpp",
+  "file": "D:/QTapplication/DiagTool/src/view/MainWindow.cpp",
+  "output": "D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool.dir/src/view/MainWindow.cpp.obj"
+},
+{
+  "directory": "D:/QTapplication/DiagTool/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DUSE_VECTOR_API=1 -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/QTapplication/DiagTool/build/DiagTool_autogen/include -ID:/QTapplication/DiagTool/src -ID:/QTapplication/DiagTool/libs -isystem C:/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Qt/6.9.1/mingw_64/include -isystem C:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Qt/6.9.1/mingw_64/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\DiagTool.dir\\src\\controller\\DiagController.cpp.obj -c D:\\QTapplication\\DiagTool\\src\\controller\\DiagController.cpp",
+  "file": "D:/QTapplication/DiagTool/src/controller/DiagController.cpp",
+  "output": "D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool.dir/src/controller/DiagController.cpp.obj"
+},
+{
+  "directory": "D:/QTapplication/DiagTool/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DUSE_VECTOR_API=1 -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/QTapplication/DiagTool/build/DiagTool_autogen/include -ID:/QTapplication/DiagTool/src -ID:/QTapplication/DiagTool/libs -isystem C:/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Qt/6.9.1/mingw_64/include -isystem C:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Qt/6.9.1/mingw_64/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\DiagTool.dir\\src\\model\\DTCModel.cpp.obj -c D:\\QTapplication\\DiagTool\\src\\model\\DTCModel.cpp",
+  "file": "D:/QTapplication/DiagTool/src/model/DTCModel.cpp",
+  "output": "D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool.dir/src/model/DTCModel.cpp.obj"
+},
+{
+  "directory": "D:/QTapplication/DiagTool/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DUSE_VECTOR_API=1 -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/QTapplication/DiagTool/build/DiagTool_autogen/include -ID:/QTapplication/DiagTool/src -ID:/QTapplication/DiagTool/libs -isystem C:/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Qt/6.9.1/mingw_64/include -isystem C:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Qt/6.9.1/mingw_64/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\DiagTool.dir\\src\\uds\\VxlWrapper.cpp.obj -c D:\\QTapplication\\DiagTool\\src\\uds\\VxlWrapper.cpp",
+  "file": "D:/QTapplication/DiagTool/src/uds/VxlWrapper.cpp",
+  "output": "D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool.dir/src/uds/VxlWrapper.cpp.obj"
+},
+{
+  "directory": "D:/QTapplication/DiagTool/build",
+  "command": "c:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DUSE_VECTOR_API=1 -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/QTapplication/DiagTool/build/DiagTool_autogen/include -ID:/QTapplication/DiagTool/src -ID:/QTapplication/DiagTool/libs -isystem C:/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Qt/6.9.1/mingw_64/include -isystem C:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Qt/6.9.1/mingw_64/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\DiagTool.dir\\src\\utils\\DTCParser.cpp.obj -c D:\\QTapplication\\DiagTool\\src\\utils\\DTCParser.cpp",
+  "file": "D:/QTapplication/DiagTool/src/utils/DTCParser.cpp",
+  "output": "D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool.dir/src/utils/DTCParser.cpp.obj"
+}
+]

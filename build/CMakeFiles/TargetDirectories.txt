@@ -1,0 +1,6 @@
+D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool.dir
+D:/QTapplication/DiagTool/build/CMakeFiles/gen-vxlapi.dir
+D:/QTapplication/DiagTool/build/CMakeFiles/edit_cache.dir
+D:/QTapplication/DiagTool/build/CMakeFiles/rebuild_cache.dir
+D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool_autogen_timestamp_deps.dir
+D:/QTapplication/DiagTool/build/CMakeFiles/DiagTool_autogen.dir
