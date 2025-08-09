@@ -78,35 +78,49 @@ bool DiagController::sendUDSRequest(const QString &ecu,
 }
 
 // Parse ECU response into a list of DTCInfo
-QList<DTCInfo> DiagController::processDTCResponse(const QByteArray &response,
-                                                  const QString &ecu) {
+QList<DTCInfo> DiagController::processDTCResponse(const QByteArray &response, const QString &ecu) {
     QList<DTCInfo> dtcList;
 
-    if (response.size() < 3) {
+    if (response.size() < 5) {
         qWarning() << "Invalid response from ECU" << ecu << ":" << response.toHex();
         return dtcList;
     }
 
-    // ISO 14229: 0x59 is the positive response for service 0x19
-    if ((quint8)response[0] != 0x59) {
-        qWarning() << "ECU" << ecu << "returned negative response:" << response.toHex();
+    const quint8 sid = static_cast<quint8>(response[0]);
+    if (sid == 0x7F) {
+        // Negative response cho service 0x19
+        if (response.size() >= 3) {
+            const quint8 nrc = static_cast<quint8>(response[2]);
+            qWarning() << "ECU" << ecu << "returned NRC" << Qt::hex << nrc << "payload:" << response.toHex();
+        } else {
+            qWarning() << "ECU" << ecu << "returned malformed negative response:" << response.toHex();
+        }
         return dtcList;
     }
 
-    // Number of DTCs = (remaining bytes) / 4 (1 byte status + 3 bytes DTC)
-    for (int i = 3; i + 3 < response.size(); i += 4) {
-        quint32 dtcCode = ((quint8)response[i] << 16) |
-                          ((quint8)response[i + 1] << 8) |
-                          (quint8)response[i + 2];
+    if (sid != 0x59 || static_cast<quint8>(response[1]) != 0x02) {
+        qWarning() << "ECU" << ecu << "returned unexpected response:" << response.toHex();
+        return dtcList;
+    }
+
+    // [2]=DTCStatusAvailabilityMask, [3]=DTCFormatIdentifier, [4]=echoed StatusMask
+    int offset = 5;
+    while (offset + 3 < response.size()) {
+        quint32 dtcCode = (quint32(static_cast<quint8>(response[offset])) << 16) |
+                          (quint32(static_cast<quint8>(response[offset + 1])) << 8) |
+                          (quint32(static_cast<quint8>(response[offset + 2])));
+        // quint8 status = static_cast<quint8>(response[offset + 3]); // dùng nếu cần
 
         QString dtcStr = QString("%1").arg(dtcCode, 6, 16, QLatin1Char('0')).toUpper();
-    // If not using a JSON lookup, just create DTCInfo with DTC code and ECU
-    DTCInfo info;
-    info.ecu = ecu.toStdString();
-    info.dtcCode = dtcStr.toStdString();
-    info.description = "";
-    info.severity = "";
-    dtcList.append(info);
+
+        DTCInfo info;
+        info.ecu = ecu.toStdString();
+        info.dtcCode = dtcStr.toStdString();
+        info.description = "";
+        info.severity = "";
+        dtcList.append(info);
+
+        offset += 4;
     }
 
     return dtcList;
@@ -130,8 +144,6 @@ void DiagController::requestDTCs(const QStringList &selectedECUs) {
     request.append(char(0x19)); // Service: ReadDTCInformation
     request.append(char(0x02)); // Subfunction: ReportDTCByStatusMask
     request.append(char(0xFF)); // Status mask byte 1
-    request.append(char(0xFF)); // Status mask byte 2
-    request.append(char(0xFF)); // Status mask byte 3
 
     for (const QString &ecu : selectedECUs) {
         QByteArray response;
